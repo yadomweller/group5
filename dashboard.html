@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Dashboard</title>
+  <!-- Font Awesome CDN link -->
+  <link rel="stylesheet" href="./styles/sidebar_style.css">
+  <link rel="stylesheet" href="./styles/dashboard_style.css">
+</head>
+<body>
+
+ <div class="sidebar">
+  <div class="logo"></div>
+  <ul class="main">
+    <li class="active">
+      <a href="dashboard.html">
+        <img src="./images/1.png" alt="" class="icon-image">
+        <span>Homepage</span>
+      </a>
+    </li>
+    <li>
+      <a href="profilepage.html">
+        <img src="./images/2.png" alt="" class="icon-image">
+        <span>Profile Page</span>
+      </a>
+    </li>
+    <li>
+      <a href="bank.html">
+        <img src="./images/3.png" alt="" class="icon-dendro">
+        <span>Banking system</span>
+      </a>
+    </li>
+    <li>
+      <a href="wagecalculator.html">
+        <img src="./images/4.png" alt="" class="icon-image">
+        <span>Wage Calculator</span>
+      </a>
+    </li>
+    <li>
+      <a href="conversion.html">
+        <img src="./images/5.png" alt="" class="icon-geo">
+        <span>Conversion</span>
+      </a>
+    </li>
+    <li>
+      <a href="loginsystem.html" onclick="confirmLogout(event)">
+        <img src="./images/6.png" alt="" class="icon-hydro">
+        <span>Logout</span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+<script>
+  function confirmLogout(event) {
+    event.preventDefault(); // Prevents the default link behavior
+
+    const confirmation = confirm("Are you sure you want to logout?");
+    if (confirmation) {
+      window.location.href = "loginsystem.html";
+    }
+  }
+</script>
+
+  <div class="main--content">
+    <div class="header--wrapper">
+      <div class="header--title">
+          <span>Welcome</span>
+          <h2>Homepage</h2>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

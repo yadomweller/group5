@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Unit Converter</title>
+  <!-- This is for connecting the javascript in .js to .html -->
+  <script src="./js/conversion_java.js"></script>
+  <!-- This is for connecting the style in .css to .html  -->
+  <link rel="stylesheet" href="./styles/sidebar_style.css">
+  <link rel="stylesheet" href="./styles/conversion_style.css">
+</head>
+<body>
+ <!-- This is the sidebar -->
+ <div class="sidebar">
+  <div class="logo"></div>
+  <ul class="main">
+    <li>
+      <a href="dashboard.html">
+        <img src="./images/1.png" alt="" class="icon-image">
+        <span>Homepage</span>
+      </a>
+    </li>
+    <li>
+      <a href="profilepage.html">
+        <img src="./images/2.png" alt="" class="icon-image">
+        <span>Profile Page</span>
+      </a>
+    </li>
+    <li>
+      <a href="bank.html">
+        <img src="./images/3.png" alt="" class="icon-dendro">
+        <span>Banking system</span>
+      </a>
+    </li>
+    <li>
+      <a href="wagecalculator.html">
+        <img src="./images/4.png" alt="" class="icon-image">
+        <span>Wage Calculator</span>
+      </a>
+    </li>
+    <li class="active">
+      <a href="conversion.html">
+        <img src="./images/5.png" alt="" class="icon-geo">
+        <span>Conversion</span>
+      </a>
+    </li>
+    <li>
+      <a href="loginsystem.html" onclick="confirmLogout(event)">
+        <img src="./images/6.png" alt="" class="icon-hydro">
+        <span>Logout</span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+<script>
+  function confirmLogout(event) {
+    event.preventDefault(); // Prevents the default link behavior
+
+    const confirmation = confirm("Are you sure you want to logout?");
+    if (confirmation) {
+      window.location.href = "loginsystem.html";
+    }
+  }
+</script>
+
+  <!-- This is the contents -->
+  <div class="main--content">
+    <div class="header--wrapper">
+      <div class="header--title">
+        <span>Welcome</span>
+        <h2>Conversion</h2>
+      </div>
+    </div>
+
+    <div class="statistic--container">
+      <div class="converter">
+        
+        <div class="section">
+          <h3>Temp Converter</h3>
+          <label for="tempInput">Temperature:</label>
+          <input type="number" id="tempInput">
+          <select id="tempUnit">
+            <option value="celsius">Celsius</option>
+            <option value="fahrenheit">Fahrenheit</option>
+            <option value="kelvin">Kelvin</option>
+          </select>
+          <button onclick="convertTemperature()">Convert</button>
+          <p id="tempResult"></p>
+        </div>
+
+        <div class="section">
+          <h3>Volume Converter</h3>
+          <label for="volInput">Volume:</label>
+          <input type="number" id="volInput">
+          <select id="volUnit">
+            <option value="milliliter">Milliliter</option>
+            <option value="liter">Liter</option>
+            <option value="cubicMeter">Cubic Meter</option>
+          </select>
+          <button onclick="convertVolume()">Convert</button>
+          <p id="volResult"></p>
+        </div>
+
+        <div class="section">
+          <h3>Pressure Converter</h3>
+          <label for="presInput">Pressure:</label>
+          <input type="number" id="presInput">
+          <select id="presUnit">
+            <option value="pascal">Pascal</option>
+            <option value="bar">Bar</option>
+            <option value="atm">Atmosphere</option>
+          </select>
+          <button onclick="convertPressure()">Convert</button>
+          <p id="presResult"></p>
+        </div>
+        
+      </div>
+    
+      <div class="statistic--content">
+      </div>
+    </div>
+  </div>
+</body>
+</html>

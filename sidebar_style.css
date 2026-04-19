@@ -1,0 +1,144 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+*{
+margin: 0;
+padding: 0;
+border: none;
+outline: none;
+box-sizing: border-box;
+font-family: "Poppins", sans-serif;
+}
+body {
+  display: flex;
+  min-height: 100vh; /* Added to ensure the sidebar extends all the way down */
+}
+
+.loader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #333333;
+  transition: opacity 0.75s, visibility 0.75s;
+}
+
+.loader--hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.loader::after {
+  content: "";
+  width: 75px;
+  height: 75px;
+  border: 15px solid #dddddd;
+  border-top-color: #0c0320;
+  border-radius: 50%;
+  animation: loading 4s ease infinite;
+}
+
+@keyframes loading {
+  from {
+    transform: rotate(0turn);
+  }
+  to {
+    transform: rotate(1turn);
+  }
+}
+
+.icon-image {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: -17px;
+  margin-left: -10px;
+}
+
+.icon-geo{
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: -17px;
+  margin-left: -10px;
+}
+.icon-dendro{
+  width: 40px;
+  height: 68px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: -17px;
+  margin-left: -12px;
+}
+.icon-hydro{
+  width: 31px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-right: -17px;
+  margin-left: -12px;
+}
+.sidebar {
+  position: sticky;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 110px;
+  padding: 0 1.7rem;
+  color: #fff;
+  overflow: hidden;
+  transition: all 0.5s linear;
+  background: #162938
+}
+
+.sidebar:hover{
+  width: 260px;
+  transition: 0.5s;
+}
+
+.logo {
+  height: 80px;
+  padding: 16px;
+}
+.main {
+  height: 88%;
+  position: relative;
+  list-style: none;
+  padding: 0;
+}
+.main li {
+  padding: 1rem;
+  margin: 8px 0;
+  border-radius: 8px;
+  transition: all 0.5s ease-in-out;
+}
+.main li:hover{
+  background: #da212125;
+}
+.active {
+  background: #da21213a;
+}
+.main a{
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.main a span{
+  overflow: hidden;
+}
+.menu a i{
+  font-size: 1.2rem;
+}
+.logout {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}

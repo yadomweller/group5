@@ -1,0 +1,113 @@
+.main--content {
+  position: relative;
+  background-image: url('../images/bg.gif');
+  width: 100%;
+  padding: 1rem;
+  background-size: cover;
+  background-position: center;
+}
+
+.header--title {
+  color: #ffffffd5;
+}
+
+.header--wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  background: rgba(8, 26, 53, 0.336);
+  border-radius: 10px;
+  padding: 10px 2rem;
+  margin-bottom: 1rem;
+  backdrop-filter: blur(2px);
+}
+
+.statistic--container {
+  padding: 2rem;
+  border-radius: 10px;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.statistic--content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.calculator,
+.deduction {
+  max-width: 400px;
+  margin: 0 auto;
+  background-color: rgba(255, 255, 255, 0.075);
+  border-radius: 8px;
+  padding: 100px;
+  margin: 30px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  width: 400px;
+  height: 400px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  backdrop-filter: blur(10px);
+}
+
+.calculator:hover,
+.deduction:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  text-align: center;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+input[type="number"],
+button {
+  display: block;
+  margin-bottom: 10px;
+  padding: 5px;
+  border-radius: 8px;
+}
+
+button {
+  width: 100%;
+  padding: 8px 16px;
+  margin-top: 10px;
+  background-color: #642523dc;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 20px;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #8d4947dc;
+}
+
+#result {
+  text-align: center;
+  font-weight: bold;
+  margin-top: 20px;
+  color: #fff;
+}
+
+h1 {
+  color: #ffffff;
+  text-align: center;
+}
+
+p{
+  color: #ffffff;
+}

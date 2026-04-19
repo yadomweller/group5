@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Profile Page</title>
+  <!-- This is for connecting the style in .css to .html -->
+  <link rel="stylesheet" href="./styles/sidebar_style.css">
+  <link rel="stylesheet" href="./styles/profilepage_style.css">
+</head>
+<body>
+  <!-- This is the sidebar -->
+ 
+ <div class="sidebar">
+  <div class="logo"></div>
+  <ul class="main">
+    <li>
+      <a href="dashboard.html">
+        <img src="./images/1.png" alt="" class="icon-image">
+        <span>Homepage</span>
+      </a>
+    </li>
+    <li class="active">
+      <a href="profilepage.html">
+        <img src="./images/2.png" alt="" class="icon-image">
+        <span>Profile Page</span>
+      </a>
+    </li>
+    <li>
+      <a href="bank.html">
+        <img src="./images/3.png" alt="" class="icon-dendro">
+        <span>Banking system</span>
+      </a>
+    </li>
+    <li>
+      <a href="wagecalculator.html">
+        <img src="./images/4.png" alt="" class="icon-image">
+        <span>Wage Calculator</span>
+      </a>
+    </li>
+    <li>
+      <a href="conversion.html">
+        <img src="./images/5.png" alt="" class="icon-geo">
+        <span>Conversion</span>
+      </a>
+    </li>
+    <li>
+      <a href="loginsystem.html" onclick="confirmLogout(event)">
+        <img src="./images/6.png" alt="" class="icon-hydro">
+        <span>Logout</span>
+      </a>
+    </li>
+  </ul>
+</div>
+
+<script>
+  function confirmLogout(event) {
+    event.preventDefault(); // Prevents the default link behavior
+
+    const confirmation = confirm("Are you sure you want to logout?");
+    if (confirmation) {
+      window.location.href = "loginsystem.html";
+    }
+  }
+</script>
+  <!-- This is the contents -->
+  <div class="main--content">
+    <div class="header--wrapper">
+      <div class="header--title">
+        <span>Welcome</span>
+        <h2>Profile Page</h2>
+      </div>
+    </div>
+
+    <div class="statistic--container">
+
+      <div class="statistic--content">
+        <div class="profile">
+          <img src="./images/cardbg_final.png" class="backgroundbg">
+          
+          <div class="profile--info">
+            <img src="./images/ruth2.jpg" alt="Profile-Picture" class="Profile-Picture">
+          </div>
+          <div class="profile--text">
+            <h3>Ruth Bernadette Perez</h3>
+            <p>Birthday: Nov 18, 2007</p>
+            <p>Loc: Mabuco, Hermosa Bataan</p>
+            <p>Email: agtwtc@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="profile">
+          <img src="./images/cardbg_final.png" class="backgroundbg">
+          <div class="profile--info">
+            <img src="./images/trish.jpg" alt="Profile-Picture" class="Profile-Picture">
+          </div>
+          <div class="profile--text">
+            <h3>Trish Enriquez</h3>
+            <p>Birthday: January 29, 2008</p>
+            <p>Loc: Burgos Hermosa Bataan </p>
+            <p>Email: enriqueztrisha@gmail.com</p>
+          </div>
+        </div>
+        <div class="profile">
+          <img src="./images/cardbg_final.png" class="backgroundbg">
+          <div class="profile--info">
+            <img src="./images/irish1.jpg" alt="Profile-Picture" class="Profile-Picture">
+          </div>
+          <div class="profile--text">
+            <h3>Irish Genzon</h3>
+            <p>Birthday: July 20, 2008</p>
+            <p>Loc: Almacen, Hermosa, Bataan</p>
+            <p>Email: genzonirishfranz@gmail.com</p>
+          </div>
+        </div>
+
+        <div class="profile">
+          <img src="./images/cardbg_final.png" class="backgroundbg">
+          <div class="profile--info">
+            <img src="./images/mj2.jpg" alt="Profile-Picture" class="Profile-Picture">
+          </div>
+          <div class="profile--text">
+            <h3>Mary Jane Lopez </h3>
+            <p>Birthday: December 26 2007</p>
+            <p>Loc: A Rivera, Hermosa Bataan</p>
+            <p>Email: janemari0120@gmail.com</p>
+            
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</body>
+</html>
